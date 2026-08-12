@@ -1,0 +1,6 @@
+{
+  "name": "Grace FlowX",
+  "description": "Workflow Automation & Work Management SaaS platform by Grace Soft Tech",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
